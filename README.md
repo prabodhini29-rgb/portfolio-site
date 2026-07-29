@@ -1,16 +1,31 @@
-# React + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website created using React and Vite.
 
-Currently, two official plugins are available:
+## Features
+1. Responsive navigation bar
+2. Hero section
+3. About Me section
+4. Skills section
+5. Projects section
+6. Footer
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+HTML, CSS, JavaScript, React, Vite
 
-## React Compiler
+## Projects Included
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Media Gallery
+A responsive media gallery where users can search images, filter by category, sort images, and preview them in a modal.
 
-## Expanding the ESLint configuration
+### Spark of Jewels
+A responsive web application designed for a jewellery store.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Website Development
+A responsive website created by converting a Figma design into a functional web interface using HTML and CSS.
+
+## Live Demo
+https://portfolio-site-theta-three-82.vercel.app/
+
+## GitHub Repository
+https://github.com/prabodhini29-rgb/portfolio-site
