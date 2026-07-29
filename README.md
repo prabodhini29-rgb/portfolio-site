@@ -29,3 +29,6 @@ https://portfolio-site-theta-three-82.vercel.app/
 
 ## GitHub Repository
 https://github.com/prabodhini29-rgb/portfolio-site
+
+## LinkedIn post URL
+https://www.linkedin.com/posts/prabodhini-wagh-29pw_skilltensor-ugcPost-7488267173786771458-w7dn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEwKorwBOyjUcMOlvUx7_Nryo921eTal_8k
